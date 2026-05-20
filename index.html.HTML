@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TNG STORE | OFFICIAL</title>
+<title> STORE | OFFICIAL</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,300;0,400;0,700;1,700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 /* ══ RESET & BASE ══ */
@@ -54,11 +54,13 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:1;
 @keyframes loadFill{to{left:0}}
 
 /* ══ HERO ══ */
-#hero{
-  position:fixed;inset:0;z-index:5000;
-  display:flex;flex-direction:column;justify-content:flex-end;
-  overflow:hidden;
+#.hero-bg{
+  position:absolute;inset:0;
+  /* تم وضع رابط الصورة الجديدة هنا */
+  background:url('https://i.postimg.cc/65tGNM5T/IMG-20260520-193949-188.jpg') center/cover no-repeat;
+  transition:transform 8s cubic-bezier(.1,0,.2,1);
 }
+
 .hero-bg{
   position:absolute;inset:0;
   background:url('https://i.postimg.cc/mggL0Vp0/IMG_20260210_224350_951.jpg') center/cover no-repeat;
